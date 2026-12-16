@@ -1,0 +1,2 @@
+Mets ici tes PDF : cv.pdf, tableau-de-synthese.pdf, procédures, attestations, synthèse de veille.
+Les noms doivent correspondre à ceux écrits dans donnees.js (sans espace ni accent de préférence).
