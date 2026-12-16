@@ -146,7 +146,7 @@
         ['profil.html', 'Profil', 'profil'],
         ['bts-sio.html', 'BTS SIO', 'bts'],
         ['realisations.html', 'Réalisations', 'realisations'],
-        ['veille.html', 'Veille', 'veille'],
+        ['veille.html', 'Veille technologique', 'veille'],
         ['contact.html', 'Contact', 'contact']
     ];
     var actif = page === 'realisation' ? 'realisations' : page;
